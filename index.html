@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Henna Handmade | حنة - كحك وبسكوت العيد | مخبز مصري في القاهرة</title>
+<meta name="description" content="Henna Handmade - حنة - كحك وبسكوت العيد، شغل بيتي 100% بالسمن البلدي، كحك سادة وملبن، بسكوت نشادر، بيتي فور، سابليه، معمول، توصيل داخل القاهرة. اطلب الآن 01068045407">
+<meta name="keywords" content="حنة, Henna Handmade, حنة هاند ميد, كحك, كحك العيد, بسكوت العيد, بسكوت نشادر, بيتي فور, سابليه, معمول, مخبز القاهرة, Henna">
+<meta name="author" content="Henna Handmade">
+<meta property="og:title" content="Henna Handmade | حنة - كحك وبسكوت العيد">
+<meta property="og:description" content="كحك وبسكوت العيد - شغل بيتي 100% - توصيل داخل القاهرة">
+<meta property="og:image" content="Henna0.png">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginPopup" class="loginPopup">
+<div class="loginBox">
+<img src="Henna0.png" class="loginLogo">
+<h2 data-i18n="welcome">أهلاً بيك في Henna ❤️</h2>
+<div id="loginChoice">
+<p style="font-size:16px;color:#5A2A0A;font-weight:bold" data-i18n="firstTime">أول مرة تدخل؟</p>
+<button class="accountBtn" onclick="showCreate()" data-i18n="createNew">اعمل حساب جديد ✨</button>
+<button class="accountBtn" style="background:white;color:#5A2A0A;border:1.5px solid #5A2A0A" onclick="showLogin()" data-i18n="haveAccount">أنا عندي حساب وهخش به 👤</button>
+<button onclick="closeLogin()" class="accountBtn2" data-i18n="guest">دخول كضيف - تخطي</button>
+</div>
+<div id="createForm" style="display:none">
+<p data-i18n="createTitle">اعمل حساب جديد</p>
+<input id="createName" placeholder="اسمك الثلاثي">
+<input id="createPhone" placeholder="رقم موبايلك" type="tel">
+<input id="createAddress" placeholder="عنوانك 📍 - اختياري">
+<button class="accountBtn" onclick="doCreate()" data-i18n="createBtn">اعمل حسابي ❤️</button>
+<button class="accountBtn2" onclick="backToChoice()" data-i18n="back">رجوع</button>
+</div>
+<div id="loginForm" style="display:none">
+<p data-i18n="loginTitle">سجل دخول الآن</p>
+<input id="loginName" placeholder="اسمك الثلاثي">
+<input id="loginPhone" placeholder="رقم موبايلك" type="tel">
+<button class="accountBtn" onclick="doLogin()" data-i18n="loginBtn">سجل دخول الآن 🟢</button>
+<button class="accountBtn2" onclick="backToChoice()" data-i18n="back">رجوع</button>
+</div>
+</div>
+</div>
+
+<header>
+<button class="menuIcon" onclick="openDrawer()">☰</button>
+<div class="headerLogo"><span>Henna Handmade</span><small data-i18n="bakery">مخبز مصري</small></div>
+<button id="cartBtn">🛒 <span id="cartCount">0</span></button>
+</header>
+
+<div id="drawerOverlay" onclick="closeDrawer()"></div>
+<div id="drawer" class="drawer">
+<div class="drawerHead">
+<img src="Henna0.png">
+<div><b>Henna Handmade</b><br><small data-i18n="bakery">مخبز مصري</small></div>
+<button onclick="closeDrawer()" class="closeX">✕</button>
+</div>
+<button onclick="closeDrawer();goHome()">🏠 <span data-i18n="navHome">الرئيسية</span></button>
+<button onclick="closeDrawer();goProducts()">▦ <span data-i18n="navProducts">المنتجات</span></button>
+<button onclick="closeDrawer();goFav()">♡ <span data-i18n="navFav">المفضلة</span></button>
+<button onclick="closeDrawer();openAccount()">👤 <span data-i18n="navAccount">حسابي</span></button>
+<hr>
+<p style="font-size:13px;color:#888;text-align:center" data-i18n="langTitle">اللغة / Language / Sprache / Langue</p>
+<div class="langRow">
+<button onclick="setLang('ar')" class="langBtn">عربي 🇪🇬</button>
+<button onclick="setLang('en')" class="langBtn">English 🇬🇧</button>
+</div>
+<div class="langRow" style="margin-top:6px">
+<button onclick="setLang('de')" class="langBtn">Deutsch 🇩🇪</button>
+<button onclick="setLang('fr')" class="langBtn">Français 🇫🇷</button>
+</div>
+<p style="font-size:12px;color:#aaa;text-align:center;margin-top:10px">📞 01068045407</p>
+</div>
+
+<div class="hero" id="topHero">
+<div class="heroOverlay">
+<img src="Henna0.png" class="profile-logo">
+<h1>Henna Handmade</h1>
+<h2>Kahk and Biscuit Eid</h2>
+<h3 data-i18n="heroSub">كحك وبسكوت العيد</h3>
+<p data-i18n="heroDesc">صناعة يدوية مصرية بحب.. طعم العيد الأصلي</p>
+<div class="heroBtns"><button id="menuBtn" data-i18n="shopNow">تسوق الآن →</button><button class="heroBtn2" data-i18n="discover">اكتشف المزيد 🌾</button></div>
+</div>
+</div>
+
+<div class="gallerySec">
+<h2 data-i18n="galleryTitle">شغلنا على الطبيعة ❤️</h2>
+<div class="gallery">
+<img src="Henna1.png" onclick="openImg(this.src)">
+<img src="Henna2.png" onclick="openImg(this.src)">
+<img src="Henna3.png" onclick="openImg(this.src)">
+<img src="Henna4.png" onclick="openImg(this.src)">
+<img src="Henna5.png" onclick="openImg(this.src)">
+<img src="Henna6.jpeg" onclick="openImg(this.src)">
+</div>
+<p class="galleryHint" data-i18n="galleryHint">دوس على أي صورة عشان تكبرها 👆</p>
+</div>
+<div id="imgPop" onclick="this.style.display='none'"><img id="imgPopImg"></div>
+
+<div class="cats" id="menu">
+<button class="active" data-filter="all" data-i18n="all">الكل</button>
+<button data-filter="kahk" data-i18n="kahk">الكحك</button>
+<button data-filter="baskot" data-i18n="baskot">البسكوت</button>
+<button data-filter="petit" data-i18n="petit">بيتي فور وسابليه</button>
+<button data-filter="maamoul" data-i18n="maamoul">المعمول والكوكيز</button>
+<button data-filter="meneen" data-i18n="meneen">المنيين</button>
+</div>
+
+<div class="bestTitle"><h2 id="productsTitle" data-i18n="best">الأكثر طلباً</h2><span>Our Eid Favorites</span></div>
+<div id="favEmpty" style="display:none;text-align:center;color:#888;padding:20px" data-i18n="favEmpty">لسه مفيش حاجة في المفضلة ❤️<br>دوس على القلب ♡ في أي منتج عشان يظهر هنا</div>
+
+<div class="grid">
+<div class="card kahk" data-name="كحك سادة" data-price="550"><img src="kahk.jpeg" class="cardImg"><div class="cardInfo"><button class="favBtn" onclick="toggleFav(this)">♡</button><h3>كحك سادة</h3><p>كحك بيتي ناعم بالسمن البلدي</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><div class="priceRow"><span class="price">550 ج.م</span><button class="addBtn">+</button></div><select class="weight"><option value="0.25">ربع كيلو - 138 ج</option><option value="0.5">نص كيلو - 275 ج</option><option value="1" selected>كيلو - 550 ج</option><option value="2">2 كيلو - 1100 ج</option></select></div></div>
+<div class="card kahk" data-name="كحك ملبن" data-price="600"><img src="kahk.jpeg" class="cardImg"><div class="cardInfo"><button class="favBtn" onclick="toggleFav(this)">♡</button><h3>كحك ملبن</h3><p>كحك محشي ملبن طري</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><div class="priceRow"><span class="price">600 ج.م</span><button class="addBtn">+</button></div><select class="weight"><option value="0.25">ربع كيلو - 150 ج</option><option value="0.5">نص كيلو - 300 ج</option><option value="1" selected>كيلو - 600 ج</option><option value="2">2 كيلو - 1200 ج</option></select></div></div>
+<div class="card kahk" data-name="كحك عين جمل" data-price="700"><img src="kahk.jpeg" class="cardImg"><div class="cardInfo"><button class="favBtn" onclick="toggleFav(this)">♡</button><h3>كحك عين جمل</h3><p>كحك فاخر بعين الجمل</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><div class="priceRow"><span class="price">700 ج.م</span><button class="addBtn">+</button></div><select class="weight"><option value="0.25">ربع كيلو - 175 ج</option><option value="0.5">نص كيلو - 350 ج</option><option value="1" selected>كيلو - 700 ج</option><option value="2">2 كيلو - 1400 ج</option></select></div></div>
+<div class="card baskot" data-name="بسكوت نشادر" data-price="350"><img src="baskot.jpeg" class="cardImg"><div class="cardInfo"><button class="favBtn" onclick="toggleFav(this)">♡</button><h3>بسكوت نشادر</h3><p>بسكوت العيد الأصلي المقرمش</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><div class="priceRow"><span class="price">350 ج.م</span><button class="addBtn">+</button></div><select class="weight"><option value="0.25">ربع كيلو - 88 ج</option><option value="0.5">نص كيلو - 175 ج</option><option value="1" selected>كيلو - 350 ج</option><option value="2">2 كيلو - 700 ج</option></select></div></div>
+<div class="card baskot" data-name="بسكوت شيكولاتة" data-price="370"><img src="baskot-choco.jpeg" class="cardImg"><div class="cardInfo"><button class="favBtn" onclick="toggleFav(this)">♡</button><h3>بسكوت شيكولاتة</h3><p>بسكوت بالشيكولاتة</p><div class="stars">⭐⭐⭐⭐⭐ (4.7)</div><div class="priceRow"><span class="price">370 ج.م</span><button class="addBtn">+</button></div><select class="weight"><option value="0.25">ربع كيلو - 93 ج</option><option value="0.5">نص كيلو - 185 ج</option><option value="1" selected>كيلو - 370 ج</option><option value="2">2 كيلو - 740 ج</option></select></div></div>
+<div class="card baskot" data-name="بسكوت مغطي" data-price="400"><img src="baskot-covered.jpeg" class="cardImg"><div class="cardInfo"><button class="favBtn" onclick="toggleFav(this)">♡</button><h3>بسكوت مغطي</h3><p>أبيض - بني - كيندر - بستاشيو</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><div class="priceRow"><span class="price">400 ج.م</span><button class="addBtn">+</button></div><select class="weight"><option value="0.25">ربع كيلو - 100 ج</option><option value="0.5">نص كيلو - 200 ج</option><option value="1" selected>كيلو - 400 ج</option><option value="2">2 كيلو - 800 ج</option></select></div></div>
+<div class="card petit" data-name="بيتي فور لوكس" data-price="530"><img src="petit.jpeg" class="cardImg"><div class="cardInfo"><button class="favBtn" onclick="toggleFav(this)">♡</button><h3>بيتي فور لوكس</h3><p>بيتي فور فاخر بالشيكولاتة والمربى</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><div class="priceRow"><span class="price">530 ج.م</span><button class="addBtn">+</button></div><select class="weight"><option value="0.25">ربع كيلو - 133 ج</option><option value="0.5">نص كيلو - 265 ج</option><option value="1" selected>كيلو - 530 ج</option><option value="2">2 كيلو - 1060 ج</option></select></div></div>
+<div class="card petit" data-name="سابليه لوكس" data-price="550"><img src="sable.jpeg" class="cardImg"><div class="cardInfo"><button class="favBtn" onclick="toggleFav(this)">♡</button><h3>سابليه لوكس</h3><p>سابليه ناعم بحشوات مختلفة</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><div class="priceRow"><span class="price">550 ج.م</span><button class="addBtn">+</button></div><select class="weight"><option value="0.25">ربع كيلو - 138 ج</option><option value="0.5">نص كيلو - 275 ج</option><option value="1" selected>كيلو - 550 ج</option><option value="2">2 كيلو - 1100 ج</option></select></div></div>
+<div class="card petit" data-name="سابليه VIP" data-price="600"><img src="sable.jpeg" class="cardImg"><div class="cardInfo"><button class="favBtn" onclick="toggleFav(this)">♡</button><h3>سابليه VIP</h3><p>سابليه VIP بالمكسرات والشيكولاتة</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><div class="priceRow"><span class="price">600 ج.م</span><button class="addBtn">+</button></div><select class="weight"><option value="0.25">ربع كيلو - 150 ج</option><option value="0.5">نص كيلو - 300 ج</option><option value="1" selected>كيلو - 600 ج</option><option value="2">2 كيلو - 1200 ج</option></select></div></div>
+<div class="card maamoul" data-name="معمول عجوة" data-price="450"><img src="maamoul.jpeg" class="cardImg"><div class="cardInfo"><button class="favBtn" onclick="toggleFav(this)">♡</button><h3>معمول عجوة</h3><p>معمول طري محشي عجوة</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><div class="priceRow"><span class="price">450 ج.م</span><button class="addBtn">+</button></div><select class="weight"><option value="0.25">ربع كيلو - 113 ج</option><option value="0.5">نص كيلو - 225 ج</option><option value="1" selected>كيلو - 450 ج</option><option value="2">2 كيلو - 900 ج</option></select></div></div>
+<div class="card maamoul" data-name="معمول شيكولاتة" data-price="430"><img src="maamoul.jpeg" class="cardImg"><div class="cardInfo"><button class="favBtn" onclick="toggleFav(this)">♡</button><h3>معمول شيكولاتة</h3><p>معمول محشي شيكولاتة</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><div class="priceRow"><span class="price">430 ج.م</span><button class="addBtn">+</button></div><select class="weight"><option value="0.25">ربع كيلو - 108 ج</option><option value="0.5">نص كيلو - 215 ج</option><option value="1" selected>كيلو - 430 ج</option><option value="2">2 كيلو - 860 ج</option></select></div></div>
+<div class="card maamoul" data-name="كوكيز أوريجنال" data-price="520"><img src="cookies.jpeg" class="cardImg"><div class="cardInfo"><button class="favBtn" onclick="toggleFav(this)">♡</button><h3>كوكيز أوريجنال</h3><p>كوكيز كلاسيك بالشيكولاتة تشيبس</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><div class="priceRow"><span class="price">520 ج.م</span><button class="addBtn">+</button></div><select class="weight"><option value="0.25">ربع كيلو - 130 ج</option><option value="0.5">نص كيلو - 260 ج</option><option value="1" selected>كيلو - 520 ج</option><option value="2">2 كيلو - 1040 ج</option></select></div></div>
+<div class="card maamoul" data-name="كوكيز كاكاو" data-price="550"><img src="cookies.jpeg" class="cardImg"><div class="cardInfo"><button class="favBtn" onclick="toggleFav(this)">♡</button><h3>كوكيز كاكاو</h3><p>كوكيز كاكاو غامق فاخر</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><div class="priceRow"><span class="price">550 ج.م</span><button class="addBtn">+</button></div><select class="weight"><option value="0.25">ربع كيلو - 138 ج</option><option value="0.5">نص كيلو - 275 ج</option><option value="1" selected>كيلو - 550 ج</option><option value="2">2 كيلو - 1100 ج</option></select></div></div>
+<div class="card maamoul" data-name="كوكيز أمريكي" data-price="600"><img src="cookies.jpeg" class="cardImg"><div class="cardInfo"><button class="favBtn" onclick="toggleFav(this)">♡</button><h3>كوكيز أمريكي</h3><p>كوكيز أمريكي طري من جوه ومقرمش من بره</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><div class="priceRow"><span class="price">600 ج.م</span><button class="addBtn">+</button></div><select class="weight"><option value="0.25">ربع كيلو - 150 ج</option><option value="0.5">نص كيلو - 300 ج</option><option value="1" selected>كيلو - 600 ج</option><option value="2">2 كيلو - 1200 ج</option></select></div></div>
+<div class="card meneen" data-name="منيين سادة" data-price="400"><img src="meneen.jpeg" class="cardImg"><div class="cardInfo"><button class="favBtn" onclick="toggleFav(this)">♡</button><h3>منيين سادة</h3><p>منيين بيتي بالسمن البلدي</p><div class="stars">⭐⭐⭐⭐⭐ (4.8)</div><div class="priceRow"><span class="price">400 ج.م</span><button class="addBtn">+</button></div><select class="weight"><option value="0.25">ربع كيلو - 100 ج</option><option value="0.5">نص كيلو - 200 ج</option><option value="1" selected>كيلو - 400 ج</option><option value="2">2 كيلو - 800 ج</option></select></div></div>
+<div class="card meneen" data-name="منيين عجوة" data-price="450"><img src="meneen.jpeg" class="cardImg"><div class="cardInfo"><button class="favBtn" onclick="toggleFav(this)">♡</button><h3>منيين عجوة</h3><p>منيين محشي عجوة</p><div class="stars">⭐⭐⭐⭐⭐ (4.9)</div><div class="priceRow"><span class="price">450 ج.م</span><button class="addBtn">+</button></div><select class="weight"><option value="0.25">ربع كيلو - 113 ج</option><option value="0.5">نص كيلو - 225 ج</option><option value="1" selected>كيلو - 450 ج</option><option value="2">2 كيلو - 900 ج</option></select></div></div>
+</div>
+
+<div class="deliveryBanner"><div><h3 data-i18n="deliveryTitle">طلبك يوصل طازة لباب البيت</h3><p data-i18n="deliveryDesc">توصيل داخل القاهرة</p><button onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})" data-i18n="orderNow">اطلب الآن →</button></div></div>
+
+<div id="accountOverlay"></div>
+<div id="accountBox" class="accountBox">
+<div class="cartHead"><h3 data-i18n="navAccount">👤 حسابي</h3><button onclick="closeAccount()" class="closeX">✕</button></div>
+<div style="background:white;padding:12px;border-radius:14px;margin-bottom:12px;text-align:center">
+<p style="font-size:13px;color:#888" data-i18n="langTitle">اللغة / Language / Sprache / Langue</p>
+<div class="langRow" style="margin-top:8px">
+<button onclick="setLang('ar')" class="langBtn">عربي 🇪🇬</button>
+<button onclick="setLang('en')" class="langBtn">English 🇬🇧</button>
+</div>
+<div class="langRow" style="margin-top:6px">
+<button onclick="setLang('de')" class="langBtn">Deutsch 🇩🇪</button>
+<button onclick="setLang('fr')" class="langBtn">Français 🇫🇷</button>
+</div>
+</div>
+<div id="accountContent"></div>
+</div>
+
+<div id="cartOverlay"></div>
+<div id="cartBox" class="cartBox">
+<div class="cartHead"><h3>🛒 <span data-i18n="cart">سلتك</span></h3><button id="closeCart" class="closeX">✕</button></div>
+<div id="cartItems"></div><div id="cartTotal"></div>
+<p class="cartLabel" data-i18n="yourData">بياناتك عشان نوصلك</p>
+<input id="custName" placeholder="اسمك الثلاثي ❤️" readonly>
+<input id="custPhone" placeholder="رقم موبايلك 📱" type="tel" readonly>
+<input id="custAddress" placeholder="عنوانك 📍 - لازم عشان التوصيل">
+<textarea id="custNotes" placeholder="ملاحظاتك على الأوردر..."></textarea>
+<p style="text-align:center; font-size:13px; color:#7A5A3A; margin:5px 0;" data-i18n="deliveryNote">🚚 التوصيل على حسب المكان</p>
+<button id="sendOrder" data-i18n="sendOrder">ابعت الأوردر كله على واتساب 🟢</button>
+<button id="clearCart" data-i18n="clearCart">امسح السلة 🗑️</button>
+</div>
+
+<div class="reviewsSec">
+<h2 data-i18n="reviewsTitle">رأي عملائنا ❤️</h2><p data-i18n="reviewsDesc">جربت شغلنا؟ قولنا رأيك</p>
+<div id="reviewsList"><div class="review"><b>أميرة ⭐⭐⭐⭐⭐</b><br><small>الكحك دايب دوخان، أحلى من الجاهز بكتير</small></div><div class="review"><b>مريم ⭐⭐⭐⭐⭐</b><br><small>البيتي فور تحفة، والتوصيل جه في معاده</small></div></div>
+<div class="reviewForm"><input id="revName" placeholder="اسمك"><select id="revStars"><option value="⭐⭐⭐⭐⭐">⭐⭐⭐⭐⭐ ممتاز</option><option value="⭐⭐⭐⭐">⭐⭐⭐⭐ حلو</option><option value="⭐⭐⭐">⭐⭐⭐ مقبول</option></select><input id="revText" placeholder="رأيك في الأوردر..."><button onclick="addReview()" data-i18n="sendReview">ابعت تقييمك ❤️</button></div>
+</div>
+
+<section><h2 data-i18n="whyTitle">ليه Henna هاند ميد؟</h2><p data-i18n="whyDesc">✅ شغل بيتي 100% - ✅ سمن بلدي - ✅ طازة كل يوم - ✅ توصيل لحد البيت</p><br><p>📞 للطلب: 01068045407</p></section>
+
+<div class="footer"><h3 data-i18n="follow">تابعنا على السوشيال ميديا ❤️</h3><a href="https://www.facebook.com/share/1X2veCFB9x/" target="_blank">فيسبوك 📘</a><a href="https://www.instagram.com/homemade_byhenna" target="_blank">انستجرام 📸</a><p>@homemade_byhenna</p></div>
+
+<script src="script.js"></script>
+</body>
+</html>
